@@ -1,0 +1,2 @@
+# bayu
+ingin bug wa
